@@ -1,0 +1,1 @@
+string double string triple string double

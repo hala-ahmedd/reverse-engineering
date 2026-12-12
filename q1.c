@@ -6,6 +6,7 @@
 int secret_function(){
   printf("Secret function\n");
   return 0;
+
 }
 
 int secret_function2(){
@@ -19,7 +20,7 @@ int big_thing(char * b){
     return -1;
   }
   char a[10];
-  a[0]=0; a[1]=0; a[2]=0; a[3]=0; a[4]=0; a[5]=0; a[6]=0; a[7]=0; a[8]=0; a[9]=0;
+  a[0]=0; a[1]=0; a[2]=0; a[3]=0; a[4]=0; a[5]=0; a[6]=0; a[7]=0; a[8] =0 ; a[9]=0;
 
   strcpy(a, b);
 
